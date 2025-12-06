@@ -1,0 +1,12 @@
+{
+    "name": "student-grade-system",
+    "version": "1.0.0",
+    "description": "学生成绩管理系统",
+    "main": "index.js",
+    "scripts": {
+        "start": "ts-node src/index.ts"
+    },
+    "dependencies": {
+        "typescript": "^5.0.0"
+    }
+}
